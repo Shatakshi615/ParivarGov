@@ -1,0 +1,460 @@
+[
+  {
+    "id": "pm-usp-csss",
+    "name": "PM-USP Central Sector Scholarship (College Students)",
+    "shortName": "PM-USP Scholarship",
+    "category": "scheme",
+    "level": "Central",
+    "state": "All",
+    "portalName": "National Scholarship Portal",
+    "officialUrl": "https://scholarships.gov.in",
+    "benefitSummary": "₹12,000 to ₹20,000 a year for regular college students from families earning up to ₹4.5 lakh. Class 12 marks must be in the top 20 percentile of the board.",
+    "deadline": "2026-12-31",
+    "deadlineNote": "The portal shows 31 December 2026 as the student last date for 2026-27. Your college must verify the form by 15 January 2027.",
+    "targetRoles": [
+      "student"
+    ],
+    "minAge": 17,
+    "maxAge": 30,
+    "maxIncome": 450000,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Previous Year Marksheet",
+      "Income Certificate",
+      "Bonafide Student Certificate",
+      "Bank Passbook (Aadhaar-seeded)"
+    ],
+    "fileSpecs": [
+      "Scanned PDF or JPG/JPEG per document",
+      "File size strictly between 50 KB and 200 KB per upload",
+      "Student name and DOB must match exactly across Aadhaar and Marksheet",
+      "Minimum 150 DPI resolution; no cropped corners or shadows"
+    ],
+    "onlineSteps": [
+      "Complete One-Time Registration (OTR) on scholarships.gov.in using Aadhaar e-KYC.",
+      "Log in with the OTR ID and select the PM-USP Central Sector Scheme for college and university students.",
+      "Enter institute AISHE code, course details, and bank account linked to Aadhaar.",
+      "Upload required PDF/JPG certificates (50–200 KB each) and preview before final submit.",
+      "Download the acknowledgement slip and share it with your college nodal officer."
+    ],
+    "offlineSteps": [
+      "Submit a printed copy of the submitted application + self-attested marksheet to your college scholarship desk.",
+      "Collect a stamped verification receipt from the Institute Nodal Officer (INO).",
+      "If any detail mismatches, visit your nearest MeeSeva / Aadhaar Seva Kendra to update Aadhaar first."
+    ],
+    "deadlineType": "last_date",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "nsp-post-matric",
+    "name": "NSP Post-Matric Scholarship",
+    "shortName": "NSP Scholarship",
+    "category": "scheme",
+    "level": "Central",
+    "state": "All",
+    "portalName": "National Scholarship Portal",
+    "officialUrl": "https://scholarships.gov.in",
+    "benefitSummary": "Fee support and a yearly allowance for SC, ST, OBC, EBC and DNT students in Class 11 and above. Income limits differ by category.",
+    "deadline": null,
+    "deadlineNote": "Each category and state has its own last date, and many states use their own portal. Check yours before you apply.",
+    "targetRoles": [
+      "student"
+    ],
+    "minAge": 15,
+    "maxAge": 30,
+    "maxIncome": 250000,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Previous Year Marksheet",
+      "Income Certificate",
+      "Bonafide Student Certificate",
+      "Bank Passbook (Aadhaar-seeded)"
+    ],
+    "fileSpecs": [
+      "Scanned PDF or JPG/JPEG per document",
+      "File size strictly between 50 KB and 200 KB per upload",
+      "Student name and DOB must match exactly across Aadhaar and Marksheet",
+      "Minimum 150 DPI resolution; no cropped corners or shadows"
+    ],
+    "onlineSteps": [
+      "Complete One-Time Registration (OTR) on scholarships.gov.in using Aadhaar e-KYC.",
+      "Log in with the generated OTR ID and select the applicable Post-Matric scheme.",
+      "Enter institute AISHE code, course details, and bank account linked to Aadhaar.",
+      "Upload required PDF/JPG certificates (50–200 KB each) and preview before final submit.",
+      "Download the acknowledgement slip and share it with your college nodal officer."
+    ],
+    "offlineSteps": [
+      "Submit a printed copy of the submitted application + self-attested marksheet to your college scholarship desk.",
+      "Collect a stamped verification receipt from the Institute Nodal Officer (INO).",
+      "If any detail mismatches, visit your nearest MeeSeva / Aadhaar Seva Kendra to update Aadhaar first."
+    ],
+    "deadlineType": "varies",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "pm-jay-ayushman",
+    "name": "Ayushman Vay Vandana (PM-JAY for 70+)",
+    "shortName": "Ayushman 70+",
+    "category": "scheme",
+    "level": "Central",
+    "state": "All",
+    "portalName": "Beneficiary Portal (NHA)",
+    "officialUrl": "https://beneficiary.nha.gov.in",
+    "benefitSummary": "Free hospital treatment up to ₹5 lakh a year for everyone aged 70 or above, whatever the family income.",
+    "deadline": null,
+    "deadlineNote": "Enrolment is open all year. Aadhaar e-KYC is required.",
+    "targetRoles": [
+      "any"
+    ],
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Active Mobile Number (Aadhaar-linked)"
+    ],
+    "fileSpecs": [
+      "No document upload: age is taken from Aadhaar",
+      "Check that the date of birth on Aadhaar is correct before e-KYC"
+    ],
+    "onlineSteps": [
+      "Open beneficiary.nha.gov.in and log in with a mobile OTP.",
+      "Choose the enrolment option for senior citizens aged 70+.",
+      "Complete Aadhaar e-KYC and download the Ayushman Vay Vandana card.",
+      "Members under 70 can search the same portal to see if the family is already on the PM-JAY list."
+    ],
+    "offlineSteps": [
+      "Visit the Ayushman Mitra helpdesk at an empanelled hospital.",
+      "Carry the original Aadhaar card for biometric e-KYC if the OTP fails."
+    ],
+    "minAge": 70,
+    "deadlineType": "open",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "pm-surya-ghar",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "shortName": "PM Surya Ghar",
+    "category": "scheme",
+    "level": "Central",
+    "state": "All",
+    "portalName": "PM Surya Ghar National Portal",
+    "officialUrl": "https://pmsuryaghar.gov.in",
+    "benefitSummary": "Up to ₹78,000 direct subsidy for rooftop solar installation and up to 300 units free electricity per month.",
+    "deadline": "2027-03-31",
+    "deadlineNote": "The scheme is set to run until 31 March 2027. The portal may stop earlier if it reaches its application limit, so apply well before.",
+    "targetRoles": [
+      "salaried",
+      "self_employed",
+      "farmer",
+      "senior_citizen"
+    ],
+    "minAge": 18,
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Latest Electricity Bill",
+      "Aadhaar Card",
+      "Bank Passbook / Cancelled Cheque",
+      "Roof Ownership Proof"
+    ],
+    "fileSpecs": [
+      "Electricity bill PDF/JPG under 500 KB (consumer number clearly visible)",
+      "Cancelled cheque JPG/PDF under 500 KB",
+      "Applicant name should match the electricity connection holder"
+    ],
+    "onlineSteps": [
+      "Register on pmsuryaghar.gov.in using your State, DISCOM name, and consumer number.",
+      "Apply for rooftop solar feasibility approval from your local electricity board.",
+      "Select an empanelled vendor, complete installation, and submit net-meter details.",
+      "Upload cancelled cheque after commissioning to receive the DBT subsidy."
+    ],
+    "offlineSteps": [
+      "Visit your local DISCOM section office only if your consumer name differs from Aadhaar.",
+      "Schedule physical net-meter inspection after the solar vendor completes installation."
+    ],
+    "deadlineType": "scheme_end",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "epfo-kyc-nomination",
+    "name": "EPFO e-Nomination & KYC Update",
+    "shortName": "EPFO KYC",
+    "category": "compliance",
+    "level": "Central",
+    "state": "All",
+    "portalName": "EPFO Member e-Sewa",
+    "officialUrl": "https://unifiedportal-mem.epfindia.gov.in",
+    "benefitSummary": "Keeps name, birth date and nominee details correct so an EPF claim is not rejected, and lets the family claim pension and insurance.",
+    "deadline": null,
+    "deadlineNote": "There is no fixed last date. Do it before you need to withdraw or claim.",
+    "targetRoles": [
+      "salaried"
+    ],
+    "minAge": 18,
+    "maxAge": 60,
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Bank Passbook / Cancelled Cheque",
+      "Family Member Aadhaar Details (for Nominee)"
+    ],
+    "fileSpecs": [
+      "Cancelled cheque/passbook JPG or JPEG strictly between 100 KB and 500 KB",
+      "Member photo JPG under 100 KB (3.5 cm x 4.5 cm)",
+      "Name, DOB, and Father's name must match identically on UAN, Aadhaar, and PAN"
+    ],
+    "onlineSteps": [
+      "Sign in to the EPFO Member e-Sewa portal with UAN, password, and OTP.",
+      "Under Manage → KYC, link Aadhaar, PAN, and Bank account (with IFSC).",
+      "Under Manage → e-Nomination, add family nominees and e-Sign via Aadhaar OTP.",
+      "Check View → Profile to verify zero spelling mismatch before raising any claim."
+    ],
+    "offlineSteps": [
+      "If the name or birth date on UAN differs from Aadhaar, ask your employer about the Joint Declaration process.",
+      "Attach self-attested copies of Aadhaar, PAN, and Class 10 marksheet for EPFO field office approval."
+    ],
+    "deadlineType": "open",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "pan-aadhaar-linking",
+    "name": "PAN–Aadhaar Linking Compliance",
+    "shortName": "PAN–Aadhaar Link",
+    "category": "compliance",
+    "level": "Central",
+    "state": "All",
+    "portalName": "Income Tax e-Filing Portal",
+    "officialUrl": "https://www.incometax.gov.in",
+    "benefitSummary": "An unlinked PAN can become inoperative, which means higher TDS and blocked refunds. Check the status once for every adult.",
+    "deadline": null,
+    "deadlineNote": "The last date (31 December 2025) has passed. If the PAN is still not linked it may be inoperative, but it can be linked by paying ₹1,000.",
+    "targetRoles": [
+      "salaried",
+      "self_employed",
+      "senior_citizen",
+      "farmer"
+    ],
+    "minAge": 18,
+    "maxIncome": null,
+    "requiredDocuments": [
+      "PAN Card",
+      "Aadhaar Card",
+      "Active Mobile Number (Aadhaar-linked)"
+    ],
+    "fileSpecs": [
+      "No file upload needed unless submitting a correction request",
+      "If correction is needed: PDF/JPG ID proof under 300 KB",
+      "Name spelling and DOB must match exactly between PAN and Aadhaar"
+    ],
+    "onlineSteps": [
+      "Open incometax.gov.in → Quick Links → Link Aadhaar Status to check current status.",
+      "If unlinked, verify whether your name and DOB match identically on both cards.",
+      "If it is unlinked, pay the ₹1,000 late fee through e-Pay Tax on the official portal only.",
+      "Submit the Link Aadhaar request and confirm status after 4–5 working days."
+    ],
+    "offlineSteps": [
+      "If demographic mismatch blocks linking, visit a TIN-FC / Protean PAN center or Aadhaar Seva Kendra to align spelling first.",
+      "Carry original Aadhaar and PAN cards for biometric verification if mobile OTP is unavailable."
+    ],
+    "deadlineType": "overdue_if_pending",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "pm-usp-csis",
+    "name": "PM-USP CSIS (Education Loan Interest Subsidy)",
+    "shortName": "Education Loan Subsidy",
+    "category": "scheme",
+    "level": "Central",
+    "state": "All",
+    "portalName": "PM Vidyalaxmi Portal",
+    "officialUrl": "https://pmvidyalaxmi.co.in",
+    "benefitSummary": "Full interest subsidy during the course and moratorium on education loans up to ₹10 lakh, for approved technical and professional courses. Family income must be up to ₹4.5 lakh.",
+    "deadline": null,
+    "deadlineNote": "Claims go through your bank each year. Ask the branch for its cut-off date.",
+    "targetRoles": [
+      "student"
+    ],
+    "minAge": 17,
+    "maxAge": 32,
+    "maxIncome": 450000,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Admission Letter & Fee Structure",
+      "Previous Year Marksheet"
+    ],
+    "fileSpecs": [
+      "PDF documents under 2 MB each",
+      "Income certificate must be issued by a competent state authority (Tahsildar/MRO)"
+    ],
+    "onlineSteps": [
+      "Open the PM Vidyalaxmi portal and register as a student.",
+      "Enter family income, institute and course details.",
+      "Apply for the loan with a participating bank.",
+      "Apply for the interest subsidy on the same portal once the loan is sanctioned."
+    ],
+    "offlineSteps": [
+      "Take the income certificate and loan details to your bank branch.",
+      "Ask the branch to confirm that the loan is tagged for the CSIS interest subsidy."
+    ],
+    "deadlineType": "open",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "pm-kisan-ekyc",
+    "name": "PM-KISAN Samman Nidhi e-KYC Renewal",
+    "shortName": "PM-KISAN e-KYC",
+    "category": "renewal",
+    "level": "Central",
+    "state": "All",
+    "portalName": "PM-KISAN Official Portal",
+    "officialUrl": "https://pmkisan.gov.in",
+    "benefitSummary": "₹6,000/year income support in three equal instalments directly into Aadhaar-linked bank accounts of eligible farmer families.",
+    "deadline": "2027-01-31",
+    "deadlineNote": "The next instalment is due between December 2026 and March 2027 and its date is not announced. We suggest finishing e-KYC by this date.",
+    "targetRoles": [
+      "farmer"
+    ],
+    "minAge": 18,
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Land Ownership Record (Pattadar Passbook)",
+      "Bank Passbook (DBT-enabled)"
+    ],
+    "fileSpecs": [
+      "Land record PDF under 200 KB",
+      "Bank account must have Aadhaar seeding (NPCI mapper) enabled"
+    ],
+    "onlineSteps": [
+      "Visit pmkisan.gov.in → Farmers Corner → e-KYC.",
+      "Enter Aadhaar number and verify with OTP sent to your linked mobile.",
+      "Check 'Beneficiary Status' to confirm Land Seeding = YES and e-KYC = YES."
+    ],
+    "offlineSteps": [
+      "If mobile OTP fails, visit the nearest Common Service Centre (CSC) for biometric e-KYC.",
+      "Verify land seeding status at the local Mandal Agriculture Office."
+    ],
+    "deadlineType": "suggested",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "ts-gruha-jyothi",
+    "name": "Telangana Gruha Jyothi (Free Electricity)",
+    "shortName": "Gruha Jyothi",
+    "category": "renewal",
+    "level": "State",
+    "state": "Telangana",
+    "portalName": "Praja Palana / TGSPDCL",
+    "officialUrl": "https://prajapalana.telangana.gov.in",
+    "benefitSummary": "Zero electricity bill for ration card (Food Security Card) homes that use up to 200 units a month. Above 200 units the full bill applies.",
+    "deadline": null,
+    "deadlineNote": "No fixed last date. Enrolment is through Praja Palana centres.",
+    "targetRoles": [
+      "homemaker",
+      "salaried",
+      "farmer",
+      "senior_citizen",
+      "self_employed"
+    ],
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Ration Card (White / Food Security Card)",
+      "Aadhaar Card",
+      "Latest Electricity Bill (USC No.)"
+    ],
+    "fileSpecs": [
+      "Clear photo/scan of Electricity Bill showing USC Number (under 500 KB)",
+      "Ration card member names must match Aadhaar"
+    ],
+    "onlineSteps": [
+      "Check application status on prajapalana.telangana.gov.in using your application number.",
+      "Verify your Unique Service Connection (USC) number matches the residential meter."
+    ],
+    "offlineSteps": [
+      "If benefit stopped or address changed, visit your local MPDO / Municipal Praja Palana Help Desk.",
+      "Submit updated electricity bill copy + White Ration Card + Aadhaar photocopy."
+    ],
+    "needsRationCard": true,
+    "deadlineType": "open",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "ts-mahalakshmi",
+    "name": "Telangana Mahalakshmi Scheme",
+    "shortName": "Mahalakshmi",
+    "category": "scheme",
+    "level": "State",
+    "state": "Telangana",
+    "portalName": "Praja Palana Portal",
+    "officialUrl": "https://prajapalana.telangana.gov.in",
+    "benefitSummary": "Free TGSRTC bus travel for women and girls, and a ₹500 LPG cylinder for ration card homes. The promised ₹2,500 a month was reported as not started in November 2026, so ignore messages asking you to pay or apply for it.",
+    "deadline": null,
+    "deadlineNote": "Bus travel needs only a Telangana ID. The LPG benefit needs a Praja Palana application.",
+    "targetRoles": [
+      "any"
+    ],
+    "genderOnly": "female",
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Aadhaar Card (Telangana Address)",
+      "Ration Card / Food Security Card",
+      "LPG Consumer Passbook",
+      "Bank Passbook"
+    ],
+    "fileSpecs": [
+      "JPG/PDF scans under 500 KB per document",
+      "Aadhaar must show current Telangana residential address for free bus travel verification"
+    ],
+    "onlineSteps": [
+      "Check household eligibility status on prajapalana.telangana.gov.in.",
+      "Ensure the woman head-of-household's Aadhaar is linked to the active LPG connection and bank account."
+    ],
+    "offlineSteps": [
+      "Submit LPG passbook and Ration Card update at the nearest Praja Palana / MeeSeva service center.",
+      "Carry original Aadhaar card when travelling on TGSRTC Palle Velugu / Express buses."
+    ],
+    "deadlineType": "open",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "scss-senior-savings",
+    "name": "Senior Citizen Savings Scheme (SCSS) and Form 121",
+    "shortName": "SCSS / Form 121",
+    "category": "renewal",
+    "level": "Central",
+    "state": "All",
+    "portalName": "India Post / Authorised Banks",
+    "officialUrl": "https://www.indiapost.gov.in",
+    "benefitSummary": "Government-backed high-interest quarterly income savings account for senior citizens aged 60+ (up to ₹30 lakh deposit limit).",
+    "deadline": "2027-04-01",
+    "deadlineNote": "Form 121 replaced Form 15H from April 2026. Submit it at the start of each tax year if no tax is due. Your own maturity date is on the passbook.",
+    "targetRoles": [
+      "senior_citizen"
+    ],
+    "minAge": 60,
+    "maxIncome": null,
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "PAN Card",
+      "SCSS Passbook",
+      "Form 121 (earlier Form 15H)",
+      "Passport Size Photo"
+    ],
+    "fileSpecs": [
+      "Passport photo under 100 KB (JPG)",
+      "PAN and Aadhaar names must match to prevent quarterly interest credit holds"
+    ],
+    "onlineSteps": [
+      "Log in to your bank's net banking, if your SCSS account is with a bank.",
+      "Submit Form 121 online if total tax for the year will be nil.",
+      "Check that the nominee details match Aadhaar."
+    ],
+    "offlineSteps": [
+      "Visit your post office or bank branch with the SCSS passbook, PAN and Aadhaar.",
+      "Submit Form 121 at the counter to avoid TDS on interest.",
+      "Ask for the extension form within one year of maturity if you want to continue for 3 more years."
+    ],
+    "deadlineType": "suggested",
+    "lastChecked": "2026-12-29"
+  }
+]
